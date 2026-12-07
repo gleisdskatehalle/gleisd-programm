@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T16:21:21+01:00",
+  "generatedAt": "2026-12-07T16:26:25+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -61,7 +61,7 @@
       "start": "",
       "end": "",
       "title": "Geschlossen",
-      "status": "fällt aus",
+      "status": "geändert",
       "category": "Öffnungszeiten",
       "categories": [
         "Öffnungszeiten"
@@ -133,6 +133,46 @@
       "url": "",
       "sourceSheet": "Skate only",
       "sourceRow": 8
+    },
+    {
+      "date": "2026-12-31",
+      "startsAt": "2026-12-31T13:00:00+01:00",
+      "endsAt": "2026-12-31T18:00:00+01:00",
+      "start": "13:00",
+      "end": "18:00",
+      "title": "Offen für alle",
+      "status": "geändert",
+      "category": "Öffnungszeiten",
+      "categories": [
+        "Öffnungszeiten"
+      ],
+      "filterId": "oeffnungszeiten",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://www.gleis-d.de/",
+      "sourceSheet": "Öffnungszeiten",
+      "sourceRow": 31
+    },
+    {
+      "date": "2027-01-01",
+      "startsAt": null,
+      "endsAt": null,
+      "start": "",
+      "end": "",
+      "title": "Geschlossen",
+      "status": "geändert",
+      "category": "Öffnungszeiten",
+      "categories": [
+        "Öffnungszeiten"
+      ],
+      "filterId": "oeffnungszeiten",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://www.gleis-d.de/",
+      "sourceSheet": "Öffnungszeiten",
+      "sourceRow": 32
     }
   ],
   "allItems": [
@@ -495,7 +535,7 @@
       "filterId": "bmxworkshop",
       "statusRelevant": false,
       "highlight": false,
-      "note": "",
+      "note": "Anmeldung nötig",
       "url": "",
       "sourceSheet": "BMX Workshop",
       "sourceRow": 7
@@ -516,7 +556,7 @@
       "filterId": "skateworkshop",
       "statusRelevant": false,
       "highlight": false,
-      "note": "",
+      "note": "Anmeldung nötig",
       "url": "",
       "sourceSheet": "Skate Workshop",
       "sourceRow": 7
@@ -637,7 +677,7 @@
       "filterId": "inlineworkshop",
       "statusRelevant": false,
       "highlight": false,
-      "note": "",
+      "note": "Anmeldung nötig",
       "url": "",
       "sourceSheet": "Inline Workshop",
       "sourceRow": 7
@@ -710,7 +750,7 @@
       "start": "",
       "end": "",
       "title": "Geschlossen",
-      "status": "fällt aus",
+      "status": "geändert",
       "category": "Öffnungszeiten",
       "categories": [
         "Öffnungszeiten"
@@ -927,12 +967,12 @@
     },
     {
       "date": "2026-12-31",
-      "startsAt": null,
-      "endsAt": null,
-      "start": "",
-      "end": "",
-      "title": "Öffnungszeiten",
-      "status": "aktiv",
+      "startsAt": "2026-12-31T13:00:00+01:00",
+      "endsAt": "2026-12-31T18:00:00+01:00",
+      "start": "13:00",
+      "end": "18:00",
+      "title": "Offen für alle",
+      "status": "geändert",
       "category": "Öffnungszeiten",
       "categories": [
         "Öffnungszeiten"
@@ -951,8 +991,8 @@
       "endsAt": null,
       "start": "",
       "end": "",
-      "title": "Öffnungszeiten",
-      "status": "aktiv",
+      "title": "Geschlossen",
+      "status": "geändert",
       "category": "Öffnungszeiten",
       "categories": [
         "Öffnungszeiten"
@@ -1484,7 +1524,7 @@
       "filterId": "inlineworkshop",
       "statusRelevant": false,
       "highlight": false,
-      "note": "",
+      "note": "Anmeldung nötig",
       "url": "",
       "sourceSheet": "Inline Workshop",
       "sourceRow": 8
@@ -1586,7 +1626,7 @@
       "filterId": "bmxworkshop",
       "statusRelevant": false,
       "highlight": false,
-      "note": "",
+      "note": "Anmeldung nötig",
       "url": "",
       "sourceSheet": "BMX Workshop",
       "sourceRow": 8
@@ -1607,7 +1647,7 @@
       "filterId": "skateworkshop",
       "statusRelevant": false,
       "highlight": false,
-      "note": "",
+      "note": "Anmeldung nötig",
       "url": "",
       "sourceSheet": "Skate Workshop",
       "sourceRow": 8
@@ -1688,7 +1728,7 @@
       "filterId": "graffitiworkshop",
       "statusRelevant": false,
       "highlight": false,
-      "note": "",
+      "note": "Anmeldung nötig",
       "url": "",
       "sourceSheet": "Graffiti Workshop",
       "sourceRow": 7
@@ -2354,7 +2394,7 @@
       "filterId": "graffitiworkshop",
       "statusRelevant": false,
       "highlight": false,
-      "note": "",
+      "note": "Anmeldung nötig",
       "url": "",
       "sourceSheet": "Graffiti Workshop",
       "sourceRow": 8
@@ -2435,7 +2475,7 @@
       "filterId": "inlineworkshop",
       "statusRelevant": false,
       "highlight": false,
-      "note": "",
+      "note": "Anmeldung nötig",
       "url": "",
       "sourceSheet": "Inline Workshop",
       "sourceRow": 9
@@ -2537,7 +2577,7 @@
       "filterId": "bmxworkshop",
       "statusRelevant": false,
       "highlight": false,
-      "note": "",
+      "note": "Anmeldung nötig",
       "url": "",
       "sourceSheet": "BMX Workshop",
       "sourceRow": 9
@@ -2558,7 +2598,7 @@
       "filterId": "skateworkshop",
       "statusRelevant": false,
       "highlight": false,
-      "note": "",
+      "note": "Anmeldung nötig",
       "url": "",
       "sourceSheet": "Skate Workshop",
       "sourceRow": 9
