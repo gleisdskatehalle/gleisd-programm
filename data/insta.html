@@ -54,6 +54,26 @@
       letter-spacing: -.025em;
     }
 
+    .week-switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0;
+    }
+
+    .week-button {
+      padding: 9px 13px;
+      border: 1px solid var(--blue);
+      border-radius: 6px;
+      background: var(--pink);
+      color: var(--blue);
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .week-button[aria-pressed="true"] { background: var(--blue); color: #fff; }
+    .week-button:disabled { opacity: .6; cursor: default; }
     .message { margin: 0 0 20px; line-height: 1.4; }
     .slides { display: grid; gap: 30px; }
 
@@ -224,6 +244,10 @@
 <body>
   <main class="page">
     <h1 class="page-title">Instagram-Story</h1>
+    <div class="week-switch" role="group" aria-label="Woche auswählen">
+      <button class="week-button" id="current-week" type="button" aria-controls="slides" aria-pressed="true" disabled>Diese Woche</button>
+      <button class="week-button" id="next-week" type="button" aria-controls="slides" aria-pressed="false" disabled>Nächste Woche</button>
+    </div>
     <p class="message" id="message" role="status">Programm wird geladen …</p>
     <div class="slides" id="slides"></div>
   </main>
@@ -252,6 +276,15 @@
     const STORY_HEIGHT = 1920;
     const MAX_ITEMS_PER_SLIDE = 8;
     const slides = document.getElementById('slides');
+    const currentWeek = document.getElementById('current-week');
+    const nextWeek = document.getElementById('next-week');
+    const today = new Date();
+    const observer = new ResizeObserver(entries => {
+      for (const entry of entries) {
+        const scale = entry.contentRect.width / STORY_WIDTH;
+        entry.target.firstElementChild.style.setProperty('--poster-scale', scale);
+      }
+    });
     const message = document.getElementById('message');
     const template = document.getElementById('poster-template');
     const headingImage = template.content.querySelector('.headline img');
@@ -262,10 +295,10 @@
     const weekLabel = new Intl.DateTimeFormat('de-DE', { timeZone: 'UTC',
       day: '2-digit', month: '2-digit', year: 'numeric' });
 
-    function getWeek() {
-      const parts = Object.fromEntries(berlinDate.formatToParts(new Date()).map(part => [part.type, part.value]));
+    function getWeek(offset) {
+      const parts = Object.fromEntries(berlinDate.formatToParts(today).map(part => [part.type, part.value]));
       const monday = new Date(Date.UTC(+parts.year, +parts.month - 1, +parts.day));
-      monday.setUTCDate(monday.getUTCDate() - (monday.getUTCDay() + 6) % 7);
+      monday.setUTCDate(monday.getUTCDate() - (monday.getUTCDay() + 6) % 7 + offset * 7);
       const sunday = new Date(monday);
       sunday.setUTCDate(sunday.getUTCDate() + 6);
       return {
@@ -431,12 +464,8 @@
     }
 
     function showSlides(pages, week) {
-      const observer = new ResizeObserver(entries => {
-        for (const entry of entries) {
-          const scale = entry.contentRect.width / STORY_WIDTH;
-          entry.target.firstElementChild.style.setProperty('--poster-scale', scale);
-        }
-      });
+      observer.disconnect();
+      slides.replaceChildren();
       pages.forEach((items, index) => {
         const number = index + 1;
         const slide = element('article', 'slide');
@@ -457,14 +486,12 @@
     }
 
     try {
-      const week = getWeek();
       const response = await fetch(DATA_URL, { cache: 'no-store' });
       if (!response.ok) throw new Error('Programmdaten konnten nicht geladen werden.');
       const data = await response.json();
       if (!Array.isArray(data.allItems)) throw new Error('Unerwartetes Datenformat.');
-      const items = data.allItems
+      const allItems = data.allItems
         .filter(item => item && /^\d{4}-\d{2}-\d{2}$/.test(item.date) &&
-          item.date >= week.start && item.date <= week.end &&
           String(item.status || '').trim().toLowerCase() !== 'ausblenden')
         .sort((a, b) => a.date.localeCompare(b.date) ||
           String(a.start || '').localeCompare(String(b.start || '')));
@@ -476,10 +503,21 @@
           document.fonts.load(weight + ' 44px "Gleis D Uni Sans"').catch(() => [])),
         document.fonts.ready
       ]);
-      const pages = paginate(items, week);
-      showSlides(pages, week);
-      message.textContent = week.label + ' · ' + items.length +
-        (items.length === 1 ? ' Termin' : ' Termine');
+      function selectWeek(offset) {
+        const week = getWeek(offset);
+        const items = allItems.filter(item => item.date >= week.start && item.date <= week.end);
+        showSlides(paginate(items, week), week);
+        currentWeek.setAttribute('aria-pressed', String(offset === 0));
+        nextWeek.setAttribute('aria-pressed', String(offset === 1));
+        message.textContent = week.label + ' · ' + items.length +
+          (items.length === 1 ? ' Termin' : ' Termine');
+      }
+
+      currentWeek.addEventListener('click', () => selectWeek(0));
+      nextWeek.addEventListener('click', () => selectWeek(1));
+      selectWeek(0);
+      currentWeek.disabled = false;
+      nextWeek.disabled = false;
     } catch (error) {
       console.error(error);
       message.textContent = 'Das Wochenprogramm konnte nicht geladen werden. Bitte lade die Seite neu.';
