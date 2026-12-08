@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T17:09:24+01:00",
+  "generatedAt": "2026-12-08T06:09:18+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -29,7 +29,28 @@
     "Skate Workshop",
     "Ü16 Session"
   ],
-  "todayItems": [],
+  "todayItems": [
+    {
+      "date": "2026-12-08",
+      "startsAt": "2026-12-08T15:00:00+01:00",
+      "endsAt": "2026-12-08T21:00:00+01:00",
+      "start": "15:00",
+      "end": "21:00",
+      "title": "Offen für alle",
+      "status": "aktiv",
+      "category": "Öffnungszeiten",
+      "categories": [
+        "Öffnungszeiten"
+      ],
+      "filterId": "oeffnungszeiten",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://www.gleis-d.de/",
+      "sourceSheet": "Öffnungszeiten",
+      "sourceRow": 8
+    }
+  ],
   "currentItems": [],
   "upcomingHighlights": [],
   "cancelledItems": [
@@ -155,27 +176,6 @@
     }
   ],
   "allItems": [
-    {
-      "date": "2026-12-07",
-      "startsAt": "2026-12-07T16:00:00+01:00",
-      "endsAt": "2026-12-07T17:30:00+01:00",
-      "start": "16:00",
-      "end": "17:30",
-      "title": "Schnupperrollen",
-      "status": "aktiv",
-      "category": "Sessions",
-      "categories": [
-        "Sessions",
-        "Kinder"
-      ],
-      "filterId": "schnupperrollen",
-      "statusRelevant": false,
-      "highlight": false,
-      "note": "Anmeldung nötig",
-      "url": "https://www.gleis-d.de/schnupperrollen",
-      "sourceSheet": "Schnupperrollen",
-      "sourceRow": 11
-    },
     {
       "date": "2026-12-08",
       "startsAt": "2026-12-08T15:00:00+01:00",
@@ -2705,6 +2705,27 @@
       "url": "https://www.gleis-d.de/",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 97
+    },
+    {
+      "date": "2027-03-08",
+      "startsAt": "2027-03-08T16:00:00+01:00",
+      "endsAt": "2027-03-08T17:30:00+01:00",
+      "start": "16:00",
+      "end": "17:30",
+      "title": "Schnupperrollen",
+      "status": "aktiv",
+      "category": "Sessions",
+      "categories": [
+        "Sessions",
+        "Kinder"
+      ],
+      "filterId": "schnupperrollen",
+      "statusRelevant": false,
+      "highlight": false,
+      "note": "Anmeldung nötig",
+      "url": "https://www.gleis-d.de/schnupperrollen",
+      "sourceSheet": "Schnupperrollen",
+      "sourceRow": 24
     }
   ],
   "warnings": []
