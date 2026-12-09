@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T14:02:36+01:00",
+  "generatedAt": "2026-12-09T06:09:23+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -31,9 +31,9 @@
   ],
   "todayItems": [
     {
-      "date": "2026-12-08",
-      "startsAt": "2026-12-08T15:00:00+01:00",
-      "endsAt": "2026-12-08T21:00:00+01:00",
+      "date": "2026-12-09",
+      "startsAt": "2026-12-09T15:00:00+01:00",
+      "endsAt": "2026-12-09T21:00:00+01:00",
       "start": "15:00",
       "end": "21:00",
       "title": "Offen für alle",
@@ -48,7 +48,7 @@
       "note": "",
       "url": "https://www.gleis-d.de/",
       "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 8
+      "sourceRow": 9
     }
   ],
   "currentItems": [],
@@ -176,26 +176,6 @@
     }
   ],
   "allItems": [
-    {
-      "date": "2026-12-08",
-      "startsAt": "2026-12-08T15:00:00+01:00",
-      "endsAt": "2026-12-08T21:00:00+01:00",
-      "start": "15:00",
-      "end": "21:00",
-      "title": "Offen für alle",
-      "status": "aktiv",
-      "category": "Öffnungszeiten",
-      "categories": [
-        "Öffnungszeiten"
-      ],
-      "filterId": "oeffnungszeiten",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://www.gleis-d.de/",
-      "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 8
-    },
     {
       "date": "2026-12-09",
       "startsAt": "2026-12-09T15:00:00+01:00",
@@ -2726,6 +2706,26 @@
       "url": "https://www.gleis-d.de/schnupperrollen",
       "sourceSheet": "Schnupperrollen",
       "sourceRow": 24
+    },
+    {
+      "date": "2027-03-09",
+      "startsAt": "2027-03-09T15:00:00+01:00",
+      "endsAt": "2027-03-09T21:00:00+01:00",
+      "start": "15:00",
+      "end": "21:00",
+      "title": "Offen für alle",
+      "status": "aktiv",
+      "category": "Öffnungszeiten",
+      "categories": [
+        "Öffnungszeiten"
+      ],
+      "filterId": "oeffnungszeiten",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://www.gleis-d.de/",
+      "sourceSheet": "Öffnungszeiten",
+      "sourceRow": 99
     }
   ],
   "warnings": []
