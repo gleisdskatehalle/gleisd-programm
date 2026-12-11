@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T14:57:13+01:00",
+  "generatedAt": "2026-12-11T19:23:14+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -45,7 +45,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 11
     },
@@ -65,7 +65,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/ueber-16",
       "sourceSheet": "Ü16 Session",
       "sourceRow": 8
     }
@@ -73,23 +73,23 @@
   "currentItems": [
     {
       "date": "2026-12-11",
-      "startsAt": "2026-12-11T13:00:00+01:00",
-      "endsAt": "2026-12-11T18:00:00+01:00",
-      "start": "13:00",
-      "end": "18:00",
-      "title": "Offen für alle",
+      "startsAt": "2026-12-11T18:00:00+01:00",
+      "endsAt": "2026-12-11T22:00:00+01:00",
+      "start": "18:00",
+      "end": "22:00",
+      "title": "Ü16 Session",
       "status": "aktiv",
-      "category": "Öffnungszeiten",
+      "category": "Sessions",
       "categories": [
-        "Öffnungszeiten"
+        "Sessions"
       ],
-      "filterId": "oeffnungszeiten",
+      "filterId": "ueber16",
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
-      "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 11
+      "url": "gleis-d.de/ueber-16",
+      "sourceSheet": "Ü16 Session",
+      "sourceRow": 8
     }
   ],
   "upcomingHighlights": [],
@@ -110,7 +110,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 24
     },
@@ -130,7 +130,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 25
     },
@@ -150,7 +150,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 26
     },
@@ -170,7 +170,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/skate-only",
       "sourceSheet": "Skate only",
       "sourceRow": 8
     },
@@ -190,7 +190,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 31
     },
@@ -210,7 +210,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 32
     }
@@ -232,7 +232,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 11
     },
@@ -252,7 +252,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/ueber-16",
       "sourceSheet": "Ü16 Session",
       "sourceRow": 8
     },
@@ -272,7 +272,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 12
     },
@@ -292,7 +292,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "Eintritt & Verleih gratis!",
-      "url": "https://www.gleis-d.de/programm",
+      "url": "https://www.gleis-d.de/mitternachtssport",
       "sourceSheet": "Mitternachtssport",
       "sourceRow": 10
     },
@@ -313,7 +313,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/programm",
+      "url": "https://www.gleis-d.de/kids-session",
       "sourceSheet": "Kids Session",
       "sourceRow": 10
     },
@@ -333,7 +333,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 13
     },
@@ -374,7 +374,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 15
     },
@@ -394,7 +394,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 16
     },
@@ -415,7 +415,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "",
+      "url": "gleis-d.de/bmx-workshop",
       "sourceSheet": "BMX Workshop",
       "sourceRow": 7
     },
@@ -436,7 +436,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "",
+      "url": "gleis-d.de/skate-workshop",
       "sourceSheet": "Skate Workshop",
       "sourceRow": 7
     },
@@ -456,7 +456,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 18
     },
@@ -476,7 +476,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/ueber-16",
       "sourceSheet": "Ü16 Session",
       "sourceRow": 9
     },
@@ -496,7 +496,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 19
     },
@@ -516,7 +516,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 20
     },
@@ -537,7 +537,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "",
+      "url": "gleis-d.de/inline-workshop",
       "sourceSheet": "Inline Workshop",
       "sourceRow": 7
     },
@@ -578,7 +578,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 22
     },
@@ -598,7 +598,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 23
     },
@@ -618,7 +618,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 24
     },
@@ -638,7 +638,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 25
     },
@@ -658,7 +658,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/ueber-16",
       "sourceSheet": "Ü16 Session",
       "sourceRow": 10
     },
@@ -678,7 +678,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 26
     },
@@ -698,7 +698,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/skate-only",
       "sourceSheet": "Skate only",
       "sourceRow": 8
     },
@@ -719,7 +719,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/programm",
+      "url": "https://www.gleis-d.de/kids-session",
       "sourceSheet": "Kids Session",
       "sourceRow": 11
     },
@@ -739,7 +739,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 27
     },
@@ -759,7 +759,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 28
     },
@@ -800,7 +800,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 29
     },
@@ -820,7 +820,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 30
     },
@@ -840,7 +840,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 31
     },
@@ -860,7 +860,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 32
     },
@@ -880,7 +880,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 33
     },
@@ -900,7 +900,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 34
     },
@@ -920,7 +920,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 35
     },
@@ -961,7 +961,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 36
     },
@@ -981,7 +981,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 37
     },
@@ -1001,7 +1001,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 38
     },
@@ -1021,7 +1021,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/bikes-only",
       "sourceSheet": "Bikes only",
       "sourceRow": 9
     },
@@ -1041,7 +1041,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 39
     },
@@ -1061,7 +1061,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/ueber-16",
       "sourceSheet": "Ü16 Session",
       "sourceRow": 11
     },
@@ -1081,7 +1081,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 40
     },
@@ -1101,7 +1101,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "Eintritt & Verleih gratis!",
-      "url": "https://www.gleis-d.de/programm",
+      "url": "https://www.gleis-d.de/mitternachtssport",
       "sourceSheet": "Mitternachtssport",
       "sourceRow": 11
     },
@@ -1122,7 +1122,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/programm",
+      "url": "https://www.gleis-d.de/kids-session",
       "sourceSheet": "Kids Session",
       "sourceRow": 12
     },
@@ -1142,7 +1142,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 41
     },
@@ -1183,7 +1183,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 43
     },
@@ -1203,7 +1203,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 44
     },
@@ -1223,7 +1223,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/flinta-only",
       "sourceSheet": "Flinta only",
       "sourceRow": 10
     },
@@ -1243,7 +1243,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 46
     },
@@ -1263,7 +1263,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/ueber-16",
       "sourceSheet": "Ü16 Session",
       "sourceRow": 12
     },
@@ -1283,7 +1283,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 47
     },
@@ -1303,7 +1303,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 48
     },
@@ -1324,7 +1324,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "",
+      "url": "gleis-d.de/inline-workshop",
       "sourceSheet": "Inline Workshop",
       "sourceRow": 8
     },
@@ -1365,7 +1365,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 50
     },
@@ -1385,7 +1385,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 51
     },
@@ -1406,7 +1406,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "",
+      "url": "gleis-d.de/bmx-workshop",
       "sourceSheet": "BMX Workshop",
       "sourceRow": 8
     },
@@ -1427,7 +1427,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "",
+      "url": "gleis-d.de/skate-workshop",
       "sourceSheet": "Skate Workshop",
       "sourceRow": 8
     },
@@ -1447,7 +1447,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 53
     },
@@ -1467,7 +1467,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/ueber-16",
       "sourceSheet": "Ü16 Session",
       "sourceRow": 13
     },
@@ -1487,7 +1487,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 54
     },
@@ -1508,7 +1508,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "",
+      "url": "gleis-d.de/graffiti-workshop",
       "sourceSheet": "Graffiti Workshop",
       "sourceRow": 7
     },
@@ -1529,7 +1529,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/programm",
+      "url": "https://www.gleis-d.de/kids-session",
       "sourceSheet": "Kids Session",
       "sourceRow": 13
     },
@@ -1549,7 +1549,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 55
     },
@@ -1590,7 +1590,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 57
     },
@@ -1610,7 +1610,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 58
     },
@@ -1630,7 +1630,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/skate-only",
       "sourceSheet": "Skate only",
       "sourceRow": 9
     },
@@ -1650,7 +1650,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 60
     },
@@ -1670,7 +1670,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/ueber-16",
       "sourceSheet": "Ü16 Session",
       "sourceRow": 14
     },
@@ -1690,7 +1690,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 61
     },
@@ -1710,7 +1710,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 62
     },
@@ -1730,7 +1730,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 63
     },
@@ -1771,7 +1771,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 64
     },
@@ -1791,7 +1791,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 65
     },
@@ -1811,7 +1811,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/bikes-only",
       "sourceSheet": "Bikes only",
       "sourceRow": 10
     },
@@ -1831,7 +1831,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 67
     },
@@ -1851,7 +1851,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/ueber-16",
       "sourceSheet": "Ü16 Session",
       "sourceRow": 15
     },
@@ -1871,7 +1871,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 68
     },
@@ -1892,7 +1892,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/programm",
+      "url": "https://www.gleis-d.de/kids-session",
       "sourceSheet": "Kids Session",
       "sourceRow": 14
     },
@@ -1912,7 +1912,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 69
     },
@@ -1953,7 +1953,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 71
     },
@@ -1973,7 +1973,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 72
     },
@@ -1993,7 +1993,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/flinta-only",
       "sourceSheet": "Flinta only",
       "sourceRow": 11
     },
@@ -2013,7 +2013,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 74
     },
@@ -2033,7 +2033,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/ueber-16",
       "sourceSheet": "Ü16 Session",
       "sourceRow": 16
     },
@@ -2053,7 +2053,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 75
     },
@@ -2074,7 +2074,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "",
+      "url": "gleis-d.de/graffiti-workshop",
       "sourceSheet": "Graffiti Workshop",
       "sourceRow": 8
     },
@@ -2094,7 +2094,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "Eintritt & Verleih gratis!",
-      "url": "https://www.gleis-d.de/programm",
+      "url": "https://www.gleis-d.de/mitternachtssport",
       "sourceSheet": "Mitternachtssport",
       "sourceRow": 12
     },
@@ -2114,7 +2114,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 76
     },
@@ -2135,7 +2135,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "",
+      "url": "gleis-d.de/inline-workshop",
       "sourceSheet": "Inline Workshop",
       "sourceRow": 9
     },
@@ -2176,7 +2176,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 78
     },
@@ -2196,7 +2196,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 79
     },
@@ -2217,7 +2217,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "",
+      "url": "gleis-d.de/bmx-workshop",
       "sourceSheet": "BMX Workshop",
       "sourceRow": 9
     },
@@ -2238,7 +2238,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "",
+      "url": "gleis-d.de/skate-workshop",
       "sourceSheet": "Skate Workshop",
       "sourceRow": 9
     },
@@ -2258,7 +2258,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 81
     },
@@ -2278,7 +2278,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/ueber-16",
       "sourceSheet": "Ü16 Session",
       "sourceRow": 17
     },
@@ -2298,7 +2298,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 82
     },
@@ -2319,7 +2319,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/programm",
+      "url": "https://www.gleis-d.de/kids-session",
       "sourceSheet": "Kids Session",
       "sourceRow": 15
     },
@@ -2339,7 +2339,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 83
     },
@@ -2380,7 +2380,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 85
     },
@@ -2400,7 +2400,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 86
     },
@@ -2420,7 +2420,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/skate-only",
       "sourceSheet": "Skate only",
       "sourceRow": 10
     },
@@ -2440,7 +2440,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 88
     },
@@ -2460,7 +2460,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/ueber-16",
       "sourceSheet": "Ü16 Session",
       "sourceRow": 18
     },
@@ -2480,7 +2480,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 89
     },
@@ -2500,7 +2500,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 90
     },
@@ -2541,7 +2541,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 92
     },
@@ -2561,7 +2561,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 93
     },
@@ -2581,7 +2581,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/bikes-only",
       "sourceSheet": "Bikes only",
       "sourceRow": 11
     },
@@ -2601,7 +2601,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 95
     },
@@ -2621,7 +2621,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/ueber-16",
       "sourceSheet": "Ü16 Session",
       "sourceRow": 19
     },
@@ -2641,7 +2641,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 96
     },
@@ -2662,7 +2662,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/programm",
+      "url": "https://www.gleis-d.de/kids-session",
       "sourceSheet": "Kids Session",
       "sourceRow": 16
     },
@@ -2682,7 +2682,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 97
     },
@@ -2723,7 +2723,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 99
     },
@@ -2743,7 +2743,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://www.gleis-d.de/",
+      "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 100
     },
@@ -2763,7 +2763,7 @@
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "",
+      "url": "gleis-d.de/flinta-only",
       "sourceSheet": "Flinta only",
       "sourceRow": 12
     }
