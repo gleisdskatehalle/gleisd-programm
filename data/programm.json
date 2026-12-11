@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T14:02:36+01:00",
+  "generatedAt": "2026-12-11T14:31:50+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -11,7 +11,6 @@
   ],
   "statuses": [
     "aktiv",
-    "fällt aus",
     "geändert"
   ],
   "sourceSheets": [
@@ -1012,7 +1011,7 @@
       "endsAt": "2027-01-07T21:00:00+01:00",
       "start": "18:00",
       "end": "21:00",
-      "title": "Bikes only",
+      "title": "Bikes only Session",
       "status": "aktiv",
       "category": "Sessions",
       "categories": [
@@ -1214,7 +1213,7 @@
       "endsAt": "2027-01-14T21:00:00+01:00",
       "start": "18:00",
       "end": "21:00",
-      "title": "FLINTA* only",
+      "title": "FLINTA* only Session",
       "status": "aktiv",
       "category": "Sessions",
       "categories": [
@@ -1621,7 +1620,7 @@
       "endsAt": "2027-01-28T21:00:00+01:00",
       "start": "18:00",
       "end": "21:00",
-      "title": "Skate Only",
+      "title": "Skate Only Session",
       "status": "aktiv",
       "category": "Sessions",
       "categories": [
@@ -1802,7 +1801,7 @@
       "endsAt": "2027-02-04T21:00:00+01:00",
       "start": "18:00",
       "end": "21:00",
-      "title": "Bikes only",
+      "title": "Bikes only Session",
       "status": "aktiv",
       "category": "Sessions",
       "categories": [
@@ -1984,7 +1983,7 @@
       "endsAt": "2027-02-11T21:00:00+01:00",
       "start": "18:00",
       "end": "21:00",
-      "title": "FLINTA* only",
+      "title": "FLINTA* only Session",
       "status": "aktiv",
       "category": "Sessions",
       "categories": [
@@ -2411,7 +2410,7 @@
       "endsAt": "2027-02-25T21:00:00+01:00",
       "start": "18:00",
       "end": "21:00",
-      "title": "Skate Only",
+      "title": "Skate Only Session",
       "status": "aktiv",
       "category": "Sessions",
       "categories": [
@@ -2572,7 +2571,7 @@
       "endsAt": "2027-03-04T21:00:00+01:00",
       "start": "18:00",
       "end": "21:00",
-      "title": "Bikes only",
+      "title": "Bikes only Session",
       "status": "aktiv",
       "category": "Sessions",
       "categories": [
@@ -2754,7 +2753,7 @@
       "endsAt": "2027-03-11T21:00:00+01:00",
       "start": "18:00",
       "end": "21:00",
-      "title": "FLINTA* only",
+      "title": "FLINTA* only Session",
       "status": "aktiv",
       "category": "Sessions",
       "categories": [
