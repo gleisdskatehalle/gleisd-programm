@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T14:03:07+01:00",
+  "generatedAt": "2026-12-11T06:09:17+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -31,24 +31,44 @@
   ],
   "todayItems": [
     {
-      "date": "2026-12-10",
-      "startsAt": "2026-12-10T18:00:00+01:00",
-      "endsAt": "2026-12-10T21:00:00+01:00",
+      "date": "2026-12-11",
+      "startsAt": "2026-12-11T13:00:00+01:00",
+      "endsAt": "2026-12-11T18:00:00+01:00",
+      "start": "13:00",
+      "end": "18:00",
+      "title": "Offen für alle",
+      "status": "aktiv",
+      "category": "Öffnungszeiten",
+      "categories": [
+        "Öffnungszeiten"
+      ],
+      "filterId": "oeffnungszeiten",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://www.gleis-d.de/",
+      "sourceSheet": "Öffnungszeiten",
+      "sourceRow": 11
+    },
+    {
+      "date": "2026-12-11",
+      "startsAt": "2026-12-11T18:00:00+01:00",
+      "endsAt": "2026-12-11T22:00:00+01:00",
       "start": "18:00",
-      "end": "21:00",
-      "title": "FLINTA* only",
+      "end": "22:00",
+      "title": "Ü16 Session",
       "status": "aktiv",
       "category": "Sessions",
       "categories": [
         "Sessions"
       ],
-      "filterId": "flintaonly",
+      "filterId": "ue16session",
       "statusRelevant": true,
       "highlight": false,
       "note": "",
       "url": "",
-      "sourceSheet": "Flinta only",
-      "sourceRow": 9
+      "sourceSheet": "Ü16 Session",
+      "sourceRow": 8
     }
   ],
   "currentItems": [],
@@ -176,26 +196,6 @@
     }
   ],
   "allItems": [
-    {
-      "date": "2026-12-10",
-      "startsAt": "2026-12-10T18:00:00+01:00",
-      "endsAt": "2026-12-10T21:00:00+01:00",
-      "start": "18:00",
-      "end": "21:00",
-      "title": "FLINTA* only",
-      "status": "aktiv",
-      "category": "Sessions",
-      "categories": [
-        "Sessions"
-      ],
-      "filterId": "flintaonly",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "",
-      "sourceSheet": "Flinta only",
-      "sourceRow": 9
-    },
     {
       "date": "2026-12-11",
       "startsAt": "2026-12-11T13:00:00+01:00",
@@ -2726,6 +2726,26 @@
       "url": "https://www.gleis-d.de/",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 100
+    },
+    {
+      "date": "2027-03-11",
+      "startsAt": "2027-03-11T18:00:00+01:00",
+      "endsAt": "2027-03-11T21:00:00+01:00",
+      "start": "18:00",
+      "end": "21:00",
+      "title": "FLINTA* only",
+      "status": "aktiv",
+      "category": "Sessions",
+      "categories": [
+        "Sessions"
+      ],
+      "filterId": "flintaonly",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "",
+      "sourceSheet": "Flinta only",
+      "sourceRow": 12
     }
   ],
   "warnings": []
