@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T19:27:10+01:00",
+  "generatedAt": "2026-12-12T06:09:17+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -30,11 +30,11 @@
   ],
   "todayItems": [
     {
-      "date": "2026-12-11",
-      "startsAt": "2026-12-11T13:00:00+01:00",
-      "endsAt": "2026-12-11T18:00:00+01:00",
+      "date": "2026-12-12",
+      "startsAt": "2026-12-12T13:00:00+01:00",
+      "endsAt": "2026-12-12T20:00:00+01:00",
       "start": "13:00",
-      "end": "18:00",
+      "end": "20:00",
       "title": "Offen für alle",
       "status": "aktiv",
       "category": "Öffnungszeiten",
@@ -47,51 +47,30 @@
       "note": "",
       "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 11
+      "sourceRow": 12
     },
     {
-      "date": "2026-12-11",
-      "startsAt": "2026-12-11T18:00:00+01:00",
-      "endsAt": "2026-12-11T22:00:00+01:00",
-      "start": "18:00",
-      "end": "22:00",
-      "title": "Ü16 Session",
+      "date": "2026-12-12",
+      "startsAt": "2026-12-12T20:00:00+01:00",
+      "endsAt": "2026-12-13T00:00:00+01:00",
+      "start": "20:00",
+      "end": "24:00",
+      "title": "Mitternachtssport",
       "status": "aktiv",
       "category": "Sessions",
       "categories": [
         "Sessions"
       ],
-      "filterId": "ueber16",
+      "filterId": "mitternachtssport",
       "statusRelevant": true,
       "highlight": false,
-      "note": "",
-      "url": "https://gleis-d.de/ueber-16",
-      "sourceSheet": "Ü16 Session",
-      "sourceRow": 8
+      "note": "Eintritt & Verleih gratis!",
+      "url": "https://gleis-d.de/mitternachtssport",
+      "sourceSheet": "Mitternachtssport",
+      "sourceRow": 10
     }
   ],
-  "currentItems": [
-    {
-      "date": "2026-12-11",
-      "startsAt": "2026-12-11T18:00:00+01:00",
-      "endsAt": "2026-12-11T22:00:00+01:00",
-      "start": "18:00",
-      "end": "22:00",
-      "title": "Ü16 Session",
-      "status": "aktiv",
-      "category": "Sessions",
-      "categories": [
-        "Sessions"
-      ],
-      "filterId": "ueber16",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://gleis-d.de/ueber-16",
-      "sourceSheet": "Ü16 Session",
-      "sourceRow": 8
-    }
-  ],
+  "currentItems": [],
   "upcomingHighlights": [],
   "cancelledItems": [
     {
@@ -216,46 +195,6 @@
     }
   ],
   "allItems": [
-    {
-      "date": "2026-12-11",
-      "startsAt": "2026-12-11T13:00:00+01:00",
-      "endsAt": "2026-12-11T18:00:00+01:00",
-      "start": "13:00",
-      "end": "18:00",
-      "title": "Offen für alle",
-      "status": "aktiv",
-      "category": "Öffnungszeiten",
-      "categories": [
-        "Öffnungszeiten"
-      ],
-      "filterId": "oeffnungszeiten",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://www.gleis-d.de/besuchen",
-      "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 11
-    },
-    {
-      "date": "2026-12-11",
-      "startsAt": "2026-12-11T18:00:00+01:00",
-      "endsAt": "2026-12-11T22:00:00+01:00",
-      "start": "18:00",
-      "end": "22:00",
-      "title": "Ü16 Session",
-      "status": "aktiv",
-      "category": "Sessions",
-      "categories": [
-        "Sessions"
-      ],
-      "filterId": "ueber16",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://gleis-d.de/ueber-16",
-      "sourceSheet": "Ü16 Session",
-      "sourceRow": 8
-    },
     {
       "date": "2026-12-12",
       "startsAt": "2026-12-12T13:00:00+01:00",
@@ -2766,6 +2705,46 @@
       "url": "https://gleis-d.de/flinta-only",
       "sourceSheet": "Flinta only",
       "sourceRow": 12
+    },
+    {
+      "date": "2027-03-12",
+      "startsAt": "2027-03-12T13:00:00+01:00",
+      "endsAt": "2027-03-12T18:00:00+01:00",
+      "start": "13:00",
+      "end": "18:00",
+      "title": "Offen für alle",
+      "status": "aktiv",
+      "category": "Öffnungszeiten",
+      "categories": [
+        "Öffnungszeiten"
+      ],
+      "filterId": "oeffnungszeiten",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://www.gleis-d.de/besuchen",
+      "sourceSheet": "Öffnungszeiten",
+      "sourceRow": 102
+    },
+    {
+      "date": "2027-03-12",
+      "startsAt": "2027-03-12T18:00:00+01:00",
+      "endsAt": "2027-03-12T22:00:00+01:00",
+      "start": "18:00",
+      "end": "22:00",
+      "title": "Ü16 Session",
+      "status": "aktiv",
+      "category": "Sessions",
+      "categories": [
+        "Sessions"
+      ],
+      "filterId": "ueber16",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://gleis-d.de/ueber-16",
+      "sourceSheet": "Ü16 Session",
+      "sourceRow": 20
     }
   ],
   "warnings": []
