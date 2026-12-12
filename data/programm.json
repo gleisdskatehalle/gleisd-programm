@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T06:09:17+01:00",
+  "generatedAt": "2026-12-12T14:03:00+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -70,7 +70,28 @@
       "sourceRow": 10
     }
   ],
-  "currentItems": [],
+  "currentItems": [
+    {
+      "date": "2026-12-12",
+      "startsAt": "2026-12-12T13:00:00+01:00",
+      "endsAt": "2026-12-12T20:00:00+01:00",
+      "start": "13:00",
+      "end": "20:00",
+      "title": "Offen für alle",
+      "status": "aktiv",
+      "category": "Öffnungszeiten",
+      "categories": [
+        "Öffnungszeiten"
+      ],
+      "filterId": "oeffnungszeiten",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://www.gleis-d.de/besuchen",
+      "sourceSheet": "Öffnungszeiten",
+      "sourceRow": 12
+    }
+  ],
   "upcomingHighlights": [],
   "cancelledItems": [
     {
@@ -284,9 +305,8 @@
       "end": "17:30",
       "title": "Schnupperrollen",
       "status": "aktiv",
-      "category": "Sessions",
+      "category": "Kinder",
       "categories": [
-        "Sessions",
         "Kinder"
       ],
       "filterId": "schnupperrollen",
@@ -375,7 +395,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "https://gleis-d.de/skate-workshop",
+      "url": "https://gleis-d.de/skateboard-workshop",
       "sourceSheet": "Skate Workshop",
       "sourceRow": 7
     },
@@ -488,9 +508,8 @@
       "end": "17:30",
       "title": "Schnupperrollen",
       "status": "aktiv",
-      "category": "Sessions",
+      "category": "Kinder",
       "categories": [
-        "Sessions",
         "Kinder"
       ],
       "filterId": "schnupperrollen",
@@ -710,9 +729,8 @@
       "end": "17:30",
       "title": "Schnupperrollen",
       "status": "aktiv",
-      "category": "Sessions",
+      "category": "Kinder",
       "categories": [
-        "Sessions",
         "Kinder"
       ],
       "filterId": "schnupperrollen",
@@ -871,9 +889,8 @@
       "end": "17:30",
       "title": "Schnupperrollen",
       "status": "aktiv",
-      "category": "Sessions",
+      "category": "Kinder",
       "categories": [
-        "Sessions",
         "Kinder"
       ],
       "filterId": "schnupperrollen",
@@ -1093,9 +1110,8 @@
       "end": "17:30",
       "title": "Schnupperrollen",
       "status": "aktiv",
-      "category": "Sessions",
+      "category": "Kinder",
       "categories": [
-        "Sessions",
         "Kinder"
       ],
       "filterId": "schnupperrollen",
@@ -1275,9 +1291,8 @@
       "end": "17:30",
       "title": "Schnupperrollen",
       "status": "aktiv",
-      "category": "Sessions",
+      "category": "Kinder",
       "categories": [
-        "Sessions",
         "Kinder"
       ],
       "filterId": "schnupperrollen",
@@ -1366,7 +1381,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "https://gleis-d.de/skate-workshop",
+      "url": "https://gleis-d.de/skateboard-workshop",
       "sourceSheet": "Skate Workshop",
       "sourceRow": 8
     },
@@ -1500,9 +1515,8 @@
       "end": "17:30",
       "title": "Schnupperrollen",
       "status": "aktiv",
-      "category": "Sessions",
+      "category": "Kinder",
       "categories": [
-        "Sessions",
         "Kinder"
       ],
       "filterId": "schnupperrollen",
@@ -1681,9 +1695,8 @@
       "end": "17:30",
       "title": "Schnupperrollen",
       "status": "aktiv",
-      "category": "Sessions",
+      "category": "Kinder",
       "categories": [
-        "Sessions",
         "Kinder"
       ],
       "filterId": "schnupperrollen",
@@ -1863,9 +1876,8 @@
       "end": "17:30",
       "title": "Schnupperrollen",
       "status": "aktiv",
-      "category": "Sessions",
+      "category": "Kinder",
       "categories": [
-        "Sessions",
         "Kinder"
       ],
       "filterId": "schnupperrollen",
@@ -2086,9 +2098,8 @@
       "end": "17:30",
       "title": "Schnupperrollen",
       "status": "aktiv",
-      "category": "Sessions",
+      "category": "Kinder",
       "categories": [
-        "Sessions",
         "Kinder"
       ],
       "filterId": "schnupperrollen",
@@ -2177,7 +2188,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "https://gleis-d.de/skate-workshop",
+      "url": "https://gleis-d.de/skateboard-workshop",
       "sourceSheet": "Skate Workshop",
       "sourceRow": 9
     },
@@ -2290,9 +2301,8 @@
       "end": "17:30",
       "title": "Schnupperrollen",
       "status": "aktiv",
-      "category": "Sessions",
+      "category": "Kinder",
       "categories": [
-        "Sessions",
         "Kinder"
       ],
       "filterId": "schnupperrollen",
@@ -2451,9 +2461,8 @@
       "end": "17:30",
       "title": "Schnupperrollen",
       "status": "aktiv",
-      "category": "Sessions",
+      "category": "Kinder",
       "categories": [
-        "Sessions",
         "Kinder"
       ],
       "filterId": "schnupperrollen",
@@ -2633,9 +2642,8 @@
       "end": "17:30",
       "title": "Schnupperrollen",
       "status": "aktiv",
-      "category": "Sessions",
+      "category": "Kinder",
       "categories": [
-        "Sessions",
         "Kinder"
       ],
       "filterId": "schnupperrollen",
