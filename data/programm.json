@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T14:02:56+01:00",
+  "generatedAt": "2026-12-15T06:09:20+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -29,7 +29,28 @@
     "Skate Workshop",
     "Ü16 Session"
   ],
-  "todayItems": [],
+  "todayItems": [
+    {
+      "date": "2026-12-15",
+      "startsAt": "2026-12-15T15:00:00+01:00",
+      "endsAt": "2026-12-15T21:00:00+01:00",
+      "start": "15:00",
+      "end": "21:00",
+      "title": "Offen für alle",
+      "status": "aktiv",
+      "category": "Öffnungszeiten",
+      "categories": [
+        "Öffnungszeiten"
+      ],
+      "filterId": "oeffnungszeiten",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://www.gleis-d.de/besuchen",
+      "sourceSheet": "Öffnungszeiten",
+      "sourceRow": 10
+    }
+  ],
   "currentItems": [],
   "upcomingHighlights": [],
   "cancelledItems": [
@@ -155,26 +176,6 @@
     }
   ],
   "allItems": [
-    {
-      "date": "2026-12-14",
-      "startsAt": "2026-12-14T16:00:00+01:00",
-      "endsAt": "2026-12-14T17:30:00+01:00",
-      "start": "16:00",
-      "end": "17:30",
-      "title": "Schnupperrollen",
-      "status": "aktiv",
-      "category": "Kinder",
-      "categories": [
-        "Kinder"
-      ],
-      "filterId": "schnupperrollen",
-      "statusRelevant": false,
-      "highlight": false,
-      "note": "Anmeldung nötig",
-      "url": "https://www.gleis-d.de/schnupperrollen",
-      "sourceSheet": "Schnupperrollen",
-      "sourceRow": 7
-    },
     {
       "date": "2026-12-15",
       "startsAt": "2026-12-15T15:00:00+01:00",
@@ -2671,6 +2672,47 @@
       "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 99
+    },
+    {
+      "date": "2027-03-15",
+      "startsAt": "2027-03-15T16:00:00+01:00",
+      "endsAt": "2027-03-15T18:00:00+01:00",
+      "start": "16:00",
+      "end": "18:00",
+      "title": "Inline-Workshop",
+      "status": "aktiv",
+      "category": "Workshops",
+      "categories": [
+        "Workshops",
+        "Kinder"
+      ],
+      "filterId": "inlineworkshop",
+      "statusRelevant": false,
+      "highlight": false,
+      "note": "Anmeldung nötig",
+      "url": "https://gleis-d.de/inline-workshop",
+      "sourceSheet": "Inline Workshop",
+      "sourceRow": 10
+    },
+    {
+      "date": "2027-03-15",
+      "startsAt": "2027-03-15T16:00:00+01:00",
+      "endsAt": "2027-03-15T17:30:00+01:00",
+      "start": "16:00",
+      "end": "17:30",
+      "title": "Schnupperrollen",
+      "status": "aktiv",
+      "category": "Kinder",
+      "categories": [
+        "Kinder"
+      ],
+      "filterId": "schnupperrollen",
+      "statusRelevant": false,
+      "highlight": false,
+      "note": "Anmeldung nötig",
+      "url": "https://www.gleis-d.de/schnupperrollen",
+      "sourceSheet": "Schnupperrollen",
+      "sourceRow": 20
     }
   ],
   "warnings": []
