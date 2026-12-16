@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T06:10:55+01:00",
+  "generatedAt": "2026-12-16T14:02:36+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -717,7 +717,7 @@
       "statusRelevant": false,
       "highlight": false,
       "note": "Anmeldung nötig",
-      "url": "https://app.acuityscheduling.com/schedule/72e31f2b/?appointmentTypeIds[]=99453718",
+      "url": "https://gleis-d.de/event/eltern-kind-workshop",
       "sourceSheet": "Skate Workshop",
       "sourceRow": 8
     },
