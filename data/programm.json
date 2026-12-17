@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-16T14:02:36+01:00",
+  "generatedAt": "2026-12-17T06:09:16+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -29,28 +29,7 @@
     "Skate Workshop",
     "Ü16 Session"
   ],
-  "todayItems": [
-    {
-      "date": "2026-12-16",
-      "startsAt": "2026-12-16T15:00:00+01:00",
-      "endsAt": "2026-12-16T21:00:00+01:00",
-      "start": "15:00",
-      "end": "21:00",
-      "title": "Offen für alle",
-      "status": "aktiv",
-      "category": "Öffnungszeiten",
-      "categories": [
-        "Öffnungszeiten"
-      ],
-      "filterId": "oeffnungszeiten",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://www.gleis-d.de/besuchen",
-      "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 11
-    }
-  ],
+  "todayItems": [],
   "currentItems": [],
   "upcomingHighlights": [],
   "cancelledItems": [
@@ -176,26 +155,6 @@
     }
   ],
   "allItems": [
-    {
-      "date": "2026-12-16",
-      "startsAt": "2026-12-16T15:00:00+01:00",
-      "endsAt": "2026-12-16T21:00:00+01:00",
-      "start": "15:00",
-      "end": "21:00",
-      "title": "Offen für alle",
-      "status": "aktiv",
-      "category": "Öffnungszeiten",
-      "categories": [
-        "Öffnungszeiten"
-      ],
-      "filterId": "oeffnungszeiten",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://www.gleis-d.de/besuchen",
-      "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 11
-    },
     {
       "date": "2026-12-17",
       "startsAt": "2026-12-17T18:00:00+01:00",
@@ -2734,6 +2693,26 @@
       "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 101
+    },
+    {
+      "date": "2027-03-17",
+      "startsAt": "2027-03-17T15:00:00+01:00",
+      "endsAt": "2027-03-17T21:00:00+01:00",
+      "start": "15:00",
+      "end": "21:00",
+      "title": "Offen für alle",
+      "status": "aktiv",
+      "category": "Öffnungszeiten",
+      "categories": [
+        "Öffnungszeiten"
+      ],
+      "filterId": "oeffnungszeiten",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://www.gleis-d.de/besuchen",
+      "sourceSheet": "Öffnungszeiten",
+      "sourceRow": 102
     }
   ],
   "warnings": []
