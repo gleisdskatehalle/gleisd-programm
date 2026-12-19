@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T14:02:40+01:00",
+  "generatedAt": "2026-12-19T06:09:17+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -31,11 +31,11 @@
   ],
   "todayItems": [
     {
-      "date": "2026-12-18",
-      "startsAt": "2026-12-18T15:00:00+01:00",
-      "endsAt": "2026-12-18T18:00:00+01:00",
-      "start": "15:00",
-      "end": "18:00",
+      "date": "2026-12-19",
+      "startsAt": "2026-12-19T13:00:00+01:00",
+      "endsAt": "2026-12-19T22:00:00+01:00",
+      "start": "13:00",
+      "end": "22:00",
       "title": "Offen für alle",
       "status": "aktiv",
       "category": "Öffnungszeiten",
@@ -48,27 +48,7 @@
       "note": "",
       "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 13
-    },
-    {
-      "date": "2026-12-18",
-      "startsAt": "2026-12-18T18:00:00+01:00",
-      "endsAt": "2026-12-18T22:00:00+01:00",
-      "start": "18:00",
-      "end": "22:00",
-      "title": "Ü16 Session",
-      "status": "aktiv",
-      "category": "Sessions",
-      "categories": [
-        "Sessions"
-      ],
-      "filterId": "ueber16",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://gleis-d.de/ueber-16",
-      "sourceSheet": "Ü16 Session",
-      "sourceRow": 7
+      "sourceRow": 14
     }
   ],
   "currentItems": [],
@@ -196,46 +176,6 @@
     }
   ],
   "allItems": [
-    {
-      "date": "2026-12-18",
-      "startsAt": "2026-12-18T15:00:00+01:00",
-      "endsAt": "2026-12-18T18:00:00+01:00",
-      "start": "15:00",
-      "end": "18:00",
-      "title": "Offen für alle",
-      "status": "aktiv",
-      "category": "Öffnungszeiten",
-      "categories": [
-        "Öffnungszeiten"
-      ],
-      "filterId": "oeffnungszeiten",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://www.gleis-d.de/besuchen",
-      "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 13
-    },
-    {
-      "date": "2026-12-18",
-      "startsAt": "2026-12-18T18:00:00+01:00",
-      "endsAt": "2026-12-18T22:00:00+01:00",
-      "start": "18:00",
-      "end": "22:00",
-      "title": "Ü16 Session",
-      "status": "aktiv",
-      "category": "Sessions",
-      "categories": [
-        "Sessions"
-      ],
-      "filterId": "ueber16",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://gleis-d.de/ueber-16",
-      "sourceSheet": "Ü16 Session",
-      "sourceRow": 7
-    },
     {
       "date": "2026-12-19",
       "startsAt": "2026-12-19T13:00:00+01:00",
@@ -2775,6 +2715,46 @@
       "url": "https://gleis-d.de/skateboard-workshop",
       "sourceSheet": "Skate Workshop",
       "sourceRow": 11
+    },
+    {
+      "date": "2027-03-19",
+      "startsAt": "2027-03-19T15:00:00+01:00",
+      "endsAt": "2027-03-19T18:00:00+01:00",
+      "start": "15:00",
+      "end": "18:00",
+      "title": "Offen für alle",
+      "status": "aktiv",
+      "category": "Öffnungszeiten",
+      "categories": [
+        "Öffnungszeiten"
+      ],
+      "filterId": "oeffnungszeiten",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://www.gleis-d.de/besuchen",
+      "sourceSheet": "Öffnungszeiten",
+      "sourceRow": 104
+    },
+    {
+      "date": "2027-03-19",
+      "startsAt": "2027-03-19T18:00:00+01:00",
+      "endsAt": "2027-03-19T22:00:00+01:00",
+      "start": "18:00",
+      "end": "22:00",
+      "title": "Ü16 Session",
+      "status": "aktiv",
+      "category": "Sessions",
+      "categories": [
+        "Sessions"
+      ],
+      "filterId": "ueber16",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://gleis-d.de/ueber-16",
+      "sourceSheet": "Ü16 Session",
+      "sourceRow": 19
     }
   ],
   "warnings": []
