@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T06:09:21+01:00",
+  "generatedAt": "2026-12-23T14:02:37+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -51,7 +51,28 @@
       "sourceRow": 18
     }
   ],
-  "currentItems": [],
+  "currentItems": [
+    {
+      "date": "2026-12-23",
+      "startsAt": "2026-12-23T13:00:00+01:00",
+      "endsAt": "2026-12-23T21:00:00+01:00",
+      "start": "13:00",
+      "end": "21:00",
+      "title": "Offen für alle",
+      "status": "aktiv",
+      "category": "Öffnungszeiten",
+      "categories": [
+        "Öffnungszeiten"
+      ],
+      "filterId": "oeffnungszeiten",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://www.gleis-d.de/besuchen",
+      "sourceSheet": "Öffnungszeiten",
+      "sourceRow": 18
+    }
+  ],
   "upcomingHighlights": [],
   "cancelledItems": [
     {
