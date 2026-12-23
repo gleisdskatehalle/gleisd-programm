@@ -409,11 +409,9 @@
       color: var(--red);
       white-space: pre-line;
       overflow-wrap: anywhere;
-    }
-    .has-heavy-italic .headline-text {
       font-family: "Gleis D Heavy Italic", "Gleis D Uni Sans", Arial, sans-serif;
       font-style: italic;
-      font-synthesis: none;
+      font-synthesis: style;
     }
     .poster.feed .headline-text { max-width: 710px; font-size: 122px; line-height: 1.04; }
     .headline-text.long-title { font-size: 78px; }
@@ -509,6 +507,7 @@
       ? 'https://gleisdskatehalle.github.io/gleisd-programm/data/programm.json'
       : './programm.json';
     const STORY_WIDTH = 1080;
+    const EXPORT_SCALE = 2;
     const FORMAT_HEIGHTS = { story: 1920, feed: 1350 };
     const slides = document.getElementById('slides');
     const currentWeek = document.getElementById('current-week');
@@ -686,15 +685,80 @@
       }
     }
 
+    async function rasterizeHeadline(poster) {
+      const headline = poster.querySelector('.headline-text');
+      if (!headline) return;
+
+      const style = getComputedStyle(headline);
+      const italicFont = style.fontWeight + ' ' + style.fontSize + ' "Gleis D Heavy Italic"';
+      const faces = await document.fonts.load('italic ' + italicFont).catch(() => []);
+      const width = headline.clientWidth;
+      const height = headline.clientHeight;
+      const lines = new Map();
+      const range = document.createRange();
+      const text = headline.firstChild;
+      let offset = 0;
+      for (const character of text.data) {
+        range.setStart(text, offset);
+        offset += character.length;
+        range.setEnd(text, offset);
+        const bounds = range.getBoundingClientRect();
+        if (bounds.width) lines.set(bounds.top, (lines.get(bounds.top) || '') + character);
+      }
+
+      const bleed = 24;
+      const imageWidth = width + bleed * 2;
+      const imageHeight = height + bleed * 2;
+      const canvas = document.createElement('canvas');
+      canvas.width = imageWidth * EXPORT_SCALE;
+      canvas.height = imageHeight * EXPORT_SCALE;
+      const context = canvas.getContext('2d');
+      context.scale(EXPORT_SCALE, EXPORT_SCALE);
+      context.font = faces.length ? 'italic ' + italicFont + ', "Gleis D Uni Sans", Arial, sans-serif'
+        : style.fontWeight + ' ' + style.fontSize + ' "Gleis D Uni Sans", Arial, sans-serif';
+      context.fillStyle = style.color;
+      context.letterSpacing = style.letterSpacing;
+      const metrics = context.measureText('Mg');
+      const fontSize = parseFloat(style.fontSize);
+      const ascent = metrics.fontBoundingBoxAscent ?? fontSize * .8;
+      const descent = metrics.fontBoundingBoxDescent ?? fontSize * .2;
+      const lineHeight = parseFloat(style.lineHeight);
+      const firstBaseline = (lineHeight + ascent - descent) / 2;
+
+      let baseline = firstBaseline;
+      for (const line of lines.values()) {
+        context.save();
+        context.translate(bleed, bleed + baseline);
+        // Keep the fallback italic even if the export browser does not synthesize the font style.
+        if (!faces.length) context.transform(1, 0, -.22, 1, 0, 0);
+        context.fillText(line, 0, 0);
+        context.restore();
+        baseline += lineHeight;
+      }
+
+      const image = new Image(imageWidth, imageHeight);
+      image.alt = headline.textContent;
+      image.src = canvas.toDataURL('image/png');
+      await image.decode();
+      Object.assign(headline.style, { position: 'relative', height: height + 'px' });
+      Object.assign(image.style, {
+        position: 'absolute', top: -bleed + 'px', left: -bleed + 'px',
+        width: imageWidth + 'px', height: imageHeight + 'px', margin: 0
+      });
+      headline.replaceChildren(image);
+    }
+
     async function download(poster, filename, button, height) {
       button.disabled = true;
       const surface = renderSurface();
       try {
         await document.fonts.ready;
-        surface.append(poster.cloneNode(true));
-        const canvas = await html2canvas(surface.firstElementChild, {
+        const exportPoster = poster.cloneNode(true);
+        surface.append(exportPoster);
+        await rasterizeHeadline(exportPoster);
+        const canvas = await html2canvas(exportPoster, {
           backgroundColor: '#FFF5F5',
-          width: STORY_WIDTH, height, scale: 2,
+          width: STORY_WIDTH, height, scale: EXPORT_SCALE,
           windowWidth: STORY_WIDTH, windowHeight: height,
           scrollX: 0, scrollY: 0, logging: false
         });
@@ -766,10 +830,9 @@
         }),
         ...[400, 700, 900].map(weight =>
           document.fonts.load(weight + ' 44px "Gleis D Uni Sans"').catch(() => [])),
+        document.fonts.load('italic 900 112px "Gleis D Heavy Italic"').catch(() => []),
         document.fonts.ready
       ]);
-      const italicFaces = await document.fonts.load('italic 900 112px "Gleis D Heavy Italic"').catch(() => []);
-      document.body.classList.toggle('has-heavy-italic', italicFaces.length > 0);
       const options = {
         weekly: document.getElementById('weekly-mode'),
         holidays: document.getElementById('holidays-mode'),
