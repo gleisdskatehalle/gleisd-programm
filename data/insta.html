@@ -35,7 +35,8 @@
 
     @font-face {
       font-family: "Gleis D Heavy Italic";
-      src: local("Uni Sans Heavy Italic"), local("UniSansHeavyItalic");
+      src: url("https://file.squarespace-cdn.com/content/v2/namespaces/fonts/libraries/5a7332a2e45a7c39d7b012a2/assets/2eb81b3b-c974-423b-822b-a9b44043e932/font.woff2") format("woff2"),
+        local("Uni Sans Heavy Italic"), local("UniSansHeavyItalic");
       font-weight: 900;
       font-style: italic;
     }
@@ -411,7 +412,7 @@
       overflow-wrap: anywhere;
       font-family: "Gleis D Heavy Italic", "Gleis D Uni Sans", Arial, sans-serif;
       font-style: italic;
-      font-synthesis: style;
+      font-synthesis: none;
     }
     .poster.feed .headline-text { max-width: 710px; font-size: 122px; line-height: 1.04; }
     .headline-text.long-title { font-size: 78px; }
@@ -687,11 +688,12 @@
 
     async function rasterizeHeadline(poster) {
       const headline = poster.querySelector('.headline-text');
-      if (!headline) return;
+      if (!headline) return true;
 
       const style = getComputedStyle(headline);
       const italicFont = style.fontWeight + ' ' + style.fontSize + ' "Gleis D Heavy Italic"';
       const faces = await document.fonts.load('italic ' + italicFont).catch(() => []);
+      if (!faces.length) return false;
       const width = headline.clientWidth;
       const height = headline.clientHeight;
       const lines = new Map();
@@ -714,8 +716,7 @@
       canvas.height = imageHeight * EXPORT_SCALE;
       const context = canvas.getContext('2d');
       context.scale(EXPORT_SCALE, EXPORT_SCALE);
-      context.font = faces.length ? 'italic ' + italicFont + ', "Gleis D Uni Sans", Arial, sans-serif'
-        : style.fontWeight + ' ' + style.fontSize + ' "Gleis D Uni Sans", Arial, sans-serif';
+      context.font = 'italic ' + italicFont;
       context.fillStyle = style.color;
       context.letterSpacing = style.letterSpacing;
       const metrics = context.measureText('Mg');
@@ -729,8 +730,6 @@
       for (const line of lines.values()) {
         context.save();
         context.translate(bleed, bleed + baseline);
-        // Keep the fallback italic even if the export browser does not synthesize the font style.
-        if (!faces.length) context.transform(1, 0, -.22, 1, 0, 0);
         context.fillText(line, 0, 0);
         context.restore();
         baseline += lineHeight;
@@ -746,6 +745,7 @@
         width: imageWidth + 'px', height: imageHeight + 'px', margin: 0
       });
       headline.replaceChildren(image);
+      return true;
     }
 
     async function download(poster, filename, button, height) {
@@ -755,7 +755,10 @@
         await document.fonts.ready;
         const exportPoster = poster.cloneNode(true);
         surface.append(exportPoster);
-        await rasterizeHeadline(exportPoster);
+        if (!await rasterizeHeadline(exportPoster)) {
+          message.textContent = 'Uni Sans Heavy Italic konnte nicht geladen werden. Lade die Seite neu und versuche den Export erneut.';
+          return;
+        }
         const canvas = await html2canvas(exportPoster, {
           backgroundColor: '#FFF5F5',
           width: STORY_WIDTH, height, scale: EXPORT_SCALE,
