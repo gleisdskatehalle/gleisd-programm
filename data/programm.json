@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T06:09:17+01:00",
+  "generatedAt": "2026-12-26T14:02:35+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -258,26 +258,6 @@
       "sourceRow": 23
     },
     {
-      "date": "2026-12-28",
-      "startsAt": "2026-12-28T16:00:00+01:00",
-      "endsAt": "2026-12-28T17:30:00+01:00",
-      "start": "16:00",
-      "end": "17:30",
-      "title": "Schnupperrollen",
-      "status": "aktiv",
-      "category": "Kinder",
-      "categories": [
-        "Kinder"
-      ],
-      "filterId": "schnupperrollen",
-      "statusRelevant": false,
-      "highlight": false,
-      "note": "Anmeldung nötig",
-      "url": "https://www.gleis-d.de/schnupperrollen",
-      "sourceSheet": "Schnupperrollen",
-      "sourceRow": 9
-    },
-    {
       "date": "2026-12-29",
       "startsAt": "2026-12-29T13:00:00+01:00",
       "endsAt": "2026-12-29T21:00:00+01:00",
@@ -437,26 +417,6 @@
       "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 30
-    },
-    {
-      "date": "2027-01-04",
-      "startsAt": "2027-01-04T16:00:00+01:00",
-      "endsAt": "2027-01-04T17:30:00+01:00",
-      "start": "16:00",
-      "end": "17:30",
-      "title": "Schnupperrollen",
-      "status": "aktiv",
-      "category": "Kinder",
-      "categories": [
-        "Kinder"
-      ],
-      "filterId": "schnupperrollen",
-      "statusRelevant": false,
-      "highlight": false,
-      "note": "Anmeldung nötig",
-      "url": "https://www.gleis-d.de/schnupperrollen",
-      "sourceSheet": "Schnupperrollen",
-      "sourceRow": 10
     },
     {
       "date": "2027-01-05",
