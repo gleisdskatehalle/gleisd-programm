@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T15:17:22+01:00",
+  "generatedAt": "2026-12-27T06:09:16+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -31,55 +31,34 @@
   ],
   "todayItems": [
     {
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T15:00:00+01:00",
-      "endsAt": "2026-12-26T21:00:00+01:00",
-      "start": "15:00",
-      "end": "21:00",
-      "title": "Offen für alle",
-      "status": "geändert",
-      "category": "Öffnungszeiten",
-      "categories": [
-        "Öffnungszeiten"
-      ],
-      "filterId": "oeffnungszeiten",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://www.gleis-d.de/besuchen",
-      "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 21
-    },
-    {
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T21:00:00+01:00",
-      "endsAt": "2026-12-27T00:00:00+01:00",
-      "start": "21:00",
-      "end": "00:00",
-      "title": "Skate Only X-Mas Special",
-      "status": "geändert",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T09:00:00+01:00",
+      "endsAt": "2026-12-27T11:00:00+01:00",
+      "start": "09:00",
+      "end": "11:00",
+      "title": "Kids Session",
+      "status": "aktiv",
       "category": "Sessions",
       "categories": [
-        "Sessions"
+        "Sessions",
+        "Kinder"
       ],
-      "filterId": "skateonly",
+      "filterId": "kidssession",
       "statusRelevant": true,
       "highlight": false,
       "note": "",
-      "url": "https://gleis-d.de/skate-only",
-      "sourceSheet": "Skate only",
+      "url": "https://www.gleis-d.de/kids-session",
+      "sourceSheet": "Kids Session",
       "sourceRow": 7
-    }
-  ],
-  "currentItems": [
+    },
     {
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T15:00:00+01:00",
-      "endsAt": "2026-12-26T21:00:00+01:00",
-      "start": "15:00",
+      "date": "2026-12-27",
+      "startsAt": "2026-12-27T13:00:00+01:00",
+      "endsAt": "2026-12-27T21:00:00+01:00",
+      "start": "13:00",
       "end": "21:00",
       "title": "Offen für alle",
-      "status": "geändert",
+      "status": "aktiv",
       "category": "Öffnungszeiten",
       "categories": [
         "Öffnungszeiten"
@@ -90,51 +69,12 @@
       "note": "",
       "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 21
+      "sourceRow": 22
     }
   ],
+  "currentItems": [],
   "upcomingHighlights": [],
   "cancelledItems": [
-    {
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T15:00:00+01:00",
-      "endsAt": "2026-12-26T21:00:00+01:00",
-      "start": "15:00",
-      "end": "21:00",
-      "title": "Offen für alle",
-      "status": "geändert",
-      "category": "Öffnungszeiten",
-      "categories": [
-        "Öffnungszeiten"
-      ],
-      "filterId": "oeffnungszeiten",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://www.gleis-d.de/besuchen",
-      "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 21
-    },
-    {
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T21:00:00+01:00",
-      "endsAt": "2026-12-27T00:00:00+01:00",
-      "start": "21:00",
-      "end": "00:00",
-      "title": "Skate Only X-Mas Special",
-      "status": "geändert",
-      "category": "Sessions",
-      "categories": [
-        "Sessions"
-      ],
-      "filterId": "skateonly",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://gleis-d.de/skate-only",
-      "sourceSheet": "Skate only",
-      "sourceRow": 7
-    },
     {
       "date": "2026-12-31",
       "startsAt": "2026-12-31T13:00:00+01:00",
@@ -177,46 +117,6 @@
     }
   ],
   "allItems": [
-    {
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T15:00:00+01:00",
-      "endsAt": "2026-12-26T21:00:00+01:00",
-      "start": "15:00",
-      "end": "21:00",
-      "title": "Offen für alle",
-      "status": "geändert",
-      "category": "Öffnungszeiten",
-      "categories": [
-        "Öffnungszeiten"
-      ],
-      "filterId": "oeffnungszeiten",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://www.gleis-d.de/besuchen",
-      "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 21
-    },
-    {
-      "date": "2026-12-26",
-      "startsAt": "2026-12-26T21:00:00+01:00",
-      "endsAt": "2026-12-27T00:00:00+01:00",
-      "start": "21:00",
-      "end": "00:00",
-      "title": "Skate Only X-Mas Special",
-      "status": "geändert",
-      "category": "Sessions",
-      "categories": [
-        "Sessions"
-      ],
-      "filterId": "skateonly",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://gleis-d.de/skate-only",
-      "sourceSheet": "Skate only",
-      "sourceRow": 7
-    },
     {
       "date": "2026-12-27",
       "startsAt": "2026-12-27T09:00:00+01:00",
@@ -2736,6 +2636,26 @@
       "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
       "sourceRow": 111
+    },
+    {
+      "date": "2027-03-27",
+      "startsAt": "2027-03-27T13:00:00+01:00",
+      "endsAt": "2027-03-27T22:00:00+01:00",
+      "start": "13:00",
+      "end": "22:00",
+      "title": "Offen für alle",
+      "status": "aktiv",
+      "category": "Öffnungszeiten",
+      "categories": [
+        "Öffnungszeiten"
+      ],
+      "filterId": "oeffnungszeiten",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://www.gleis-d.de/besuchen",
+      "sourceSheet": "Öffnungszeiten",
+      "sourceRow": 112
     }
   ],
   "warnings": []
