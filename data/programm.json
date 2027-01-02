@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T14:02:34+01:00",
+  "generatedAt": "2027-01-02T06:09:40+01:00",
   "timezone": "Europe/Berlin",
   "categories": [
     "Öffnungszeiten",
@@ -31,13 +31,13 @@
   ],
   "todayItems": [
     {
-      "date": "2027-01-01",
-      "startsAt": null,
-      "endsAt": null,
-      "start": "",
-      "end": "",
-      "title": "Geschlossen",
-      "status": "geändert",
+      "date": "2027-01-02",
+      "startsAt": "2027-01-02T13:00:00+01:00",
+      "endsAt": "2027-01-02T22:00:00+01:00",
+      "start": "13:00",
+      "end": "22:00",
+      "title": "Offen für alle",
+      "status": "aktiv",
       "category": "Öffnungszeiten",
       "categories": [
         "Öffnungszeiten"
@@ -48,54 +48,13 @@
       "note": "",
       "url": "https://www.gleis-d.de/besuchen",
       "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 27
+      "sourceRow": 28
     }
   ],
   "currentItems": [],
   "upcomingHighlights": [],
-  "cancelledItems": [
-    {
-      "date": "2027-01-01",
-      "startsAt": null,
-      "endsAt": null,
-      "start": "",
-      "end": "",
-      "title": "Geschlossen",
-      "status": "geändert",
-      "category": "Öffnungszeiten",
-      "categories": [
-        "Öffnungszeiten"
-      ],
-      "filterId": "oeffnungszeiten",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://www.gleis-d.de/besuchen",
-      "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 27
-    }
-  ],
+  "cancelledItems": [],
   "allItems": [
-    {
-      "date": "2027-01-01",
-      "startsAt": null,
-      "endsAt": null,
-      "start": "",
-      "end": "",
-      "title": "Geschlossen",
-      "status": "geändert",
-      "category": "Öffnungszeiten",
-      "categories": [
-        "Öffnungszeiten"
-      ],
-      "filterId": "oeffnungszeiten",
-      "statusRelevant": true,
-      "highlight": false,
-      "note": "",
-      "url": "https://www.gleis-d.de/besuchen",
-      "sourceSheet": "Öffnungszeiten",
-      "sourceRow": 27
-    },
     {
       "date": "2027-01-02",
       "startsAt": "2027-01-02T13:00:00+01:00",
@@ -2614,6 +2573,46 @@
       "url": "https://gleis-d.de/bikes-only",
       "sourceSheet": "Bikes only",
       "sourceRow": 10
+    },
+    {
+      "date": "2027-04-02",
+      "startsAt": "2027-04-02T13:00:00+02:00",
+      "endsAt": "2027-04-02T18:00:00+02:00",
+      "start": "13:00",
+      "end": "18:00",
+      "title": "Offen für alle",
+      "status": "aktiv",
+      "category": "Öffnungszeiten",
+      "categories": [
+        "Öffnungszeiten"
+      ],
+      "filterId": "oeffnungszeiten",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://www.gleis-d.de/besuchen",
+      "sourceSheet": "Öffnungszeiten",
+      "sourceRow": 118
+    },
+    {
+      "date": "2027-04-02",
+      "startsAt": "2027-04-02T18:00:00+02:00",
+      "endsAt": "2027-04-02T22:00:00+02:00",
+      "start": "18:00",
+      "end": "22:00",
+      "title": "Ü16 Session",
+      "status": "aktiv",
+      "category": "Sessions",
+      "categories": [
+        "Sessions"
+      ],
+      "filterId": "ueber16",
+      "statusRelevant": true,
+      "highlight": false,
+      "note": "",
+      "url": "https://gleis-d.de/ueber-16",
+      "sourceSheet": "Ü16 Session",
+      "sourceRow": 20
     }
   ],
   "warnings": []
